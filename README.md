@@ -116,9 +116,7 @@ python src/main.py
 * `proof/inbox.png` – Gmail inbox with unread emails
 * `proof/sheet.png` – Google Sheet populated with at least 5 rows
 * `proof/oauth.png` – OAuth consent screen (email blurred)
-* `proof/gmail-to-sheet demo.mp4` – video demonstration
-
-> **Note:** For GitHub, the video file can be uploaded separately if too large (>100MB)
+* `proof/demo.mp4` – video demonstration
 
 
 
