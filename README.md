@@ -1,6 +1,6 @@
 # Gmail to Google Sheets Automation
 
-**Author:** Munira Banu Abdul Jabbar Lmabuwale 
+**Author:** Munira Banu Abdul Jabbar Lambuwale 
 **Date:** 14-Jan-2026
 
 ## Project Overview
